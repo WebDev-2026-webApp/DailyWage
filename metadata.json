@@ -1,0 +1,6 @@
+{
+  "name": "LoadWage",
+  "description": "Simple, high-contrast daily wage tracker for loading and unloading work with automatic INR calculation, Excel-style sheet, filtering, and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
